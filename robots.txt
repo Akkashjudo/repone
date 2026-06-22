@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reponefitness.club/sitemap.xml

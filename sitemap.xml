@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://reponefitness.club/</loc>
+    <lastmod>2026-06-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url><loc>https://reponefitness.club/#about</loc><priority>0.8</priority></url>
+  <url><loc>https://reponefitness.club/#founder</loc><priority>0.8</priority></url>
+  <url><loc>https://reponefitness.club/#services</loc><priority>0.9</priority></url>
+  <url><loc>https://reponefitness.club/#explore</loc><priority>0.7</priority></url>
+  <url><loc>https://reponefitness.club/#gallery</loc><priority>0.7</priority></url>
+  <url><loc>https://reponefitness.club/#faq</loc><priority>0.8</priority></url>
+  <url><loc>https://reponefitness.club/#enquire</loc><priority>0.9</priority></url>
+  <url><loc>https://reponefitness.club/#contact</loc><priority>0.9</priority></url>
+</urlset>
